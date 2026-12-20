@@ -8,10 +8,10 @@ const app = express();
 
 
 var connection = mysql.createConnection({
-  host     : '192.168.180.180',
-  user     : 'root',
-  password : 'Expresso2015',
-  database : 'sitesmgt'
+  host     : process.env.DB_HOST,
+  user     : process.env.DB_USER,
+  password : process.env.DB_PASSWORD,
+  database : process.env.DB_NAME
 });
 
 connection.connect();
